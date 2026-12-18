@@ -1,0 +1,514 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample monthly listing extracts, shaped like the columns the script keeps */
+4          libname project '.';
+NOTE: Libref PROJECT was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_30af6006082f4bbb8b1f9ad841bcd70a
+5
+6          data project.JAN;
+7            input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+8            format calendar_last_scraped mmddyy10.;
+9            informat neighbourhood $20.;
+10           datalines;
+17         ;
+18         run;
+
+NOTE: The data set PROJECT.JAN has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+19
+20         data project.feb;
+21           input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+22           format calendar_last_scraped mmddyy10.;
+23           informat neighbourhood $20.;
+24           datalines;
+31         ;
+32         run;
+
+NOTE: The data set PROJECT.FEB has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33
+34         data project.March;
+35           input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+36           format calendar_last_scraped mmddyy10.;
+37           informat neighbourhood $20.;
+38           datalines;
+45         ;
+46         run;
+
+NOTE: The data set PROJECT.MARCH has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+47
+48         data project.April;
+49           input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+50           format calendar_last_scraped mmddyy10.;
+51           informat neighbourhood $20.;
+52           datalines;
+59         ;
+60         run;
+
+NOTE: The data set PROJECT.APRIL has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+61
+62         data project.May;
+63           input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+64           format calendar_last_scraped mmddyy10.;
+65           informat neighbourhood $20.;
+66           datalines;
+73         ;
+74         run;
+
+NOTE: The data set PROJECT.MAY has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+75
+76         data project.June;
+77           input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+78           format calendar_last_scraped mmddyy10.;
+79           informat neighbourhood $20.;
+80           datalines;
+87         ;
+88         run;
+
+NOTE: The data set PROJECT.JUNE has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         data project.july;
+91           input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+92           format calendar_last_scraped mmddyy10.;
+93           informat neighbourhood $20.;
+94           datalines;
+101        ;
+102        run;
+
+NOTE: The data set PROJECT.JULY has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+103
+104        data project.AUGUST;
+105          input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+106          format calendar_last_scraped mmddyy10.;
+107          informat neighbourhood $20.;
+108          datalines;
+115        ;
+116        run;
+
+NOTE: The data set PROJECT.AUGUST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+117
+118        data project.SEPT;
+119          input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+120          format calendar_last_scraped mmddyy10.;
+121          informat neighbourhood $20.;
+122          datalines;
+129        ;
+130        run;
+
+NOTE: The data set PROJECT.SEPT has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+131
+132        data project.Oct;
+133          input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+134          format calendar_last_scraped mmddyy10.;
+135          informat neighbourhood $20.;
+136          datalines;
+143        ;
+144        run;
+
+NOTE: The data set PROJECT.OCT has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+145
+146        data project.Nov;
+147          input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+148          format calendar_last_scraped mmddyy10.;
+149          informat neighbourhood $20.;
+150          datalines;
+157        ;
+158        run;
+
+NOTE: The data set PROJECT.NOV has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+159
+160        data project.Dec;
+161          input host_id price neighbourhood :$20. zipcode :$5. host_name :$10. availability_30 calendar_last_scraped :mmddyy10. host_listings_count latitude longitude;
+162          format calendar_last_scraped mmddyy10.;
+163          informat neighbourhood $20.;
+164          datalines;
+171        ;
+172        run;
+
+NOTE: The data set PROJECT.DEC has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+173
+174        /* the %web_* macros are provided by SAS Studio; stand-ins so the script runs as written */
+175        %macro web_drop_table(t); %mend web_drop_table;
+176        %macro web_open_table(t); %mend web_open_table;
+177
+178        /*data preprocessing-choose the column need*/
+179        libname project ".";
+NOTE: Libref PROJECT was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_30af6006082f4bbb8b1f9ad841bcd70a
+180
+181        data Jan_host; set project.JAN;
+182        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+183        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.JAN.
+NOTE: The data set WORK.JAN_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+184
+185        data Feb_host; set project.feb;
+186        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+187        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.FEB.
+NOTE: The data set WORK.FEB_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+188
+189        data March_host; set project.March;
+190        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+191        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.MARCH.
+NOTE: The data set WORK.MARCH_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+192
+193        data April_host; set project.April;
+194        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+195        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.APRIL.
+NOTE: The data set WORK.APRIL_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+196
+197        data May_host; set project.May;
+198        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+199        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.MAY.
+NOTE: The data set WORK.MAY_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+200        data June_host; set project.June;
+201        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+202        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.JUNE.
+NOTE: The data set WORK.JUNE_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+203        data First_half_host;set Jan_host Feb_host March_host April_host May_host June_host;
+204        	revenue= price *availability_30;
+205        run;
+
+NOTE: There were 6 observations read from the data set WORK.JAN_HOST.
+NOTE: There were 6 observations read from the data set WORK.FEB_HOST.
+NOTE: There were 6 observations read from the data set WORK.MARCH_HOST.
+NOTE: There were 6 observations read from the data set WORK.APRIL_HOST.
+NOTE: There were 6 observations read from the data set WORK.MAY_HOST.
+NOTE: There were 6 observations read from the data set WORK.JUNE_HOST.
+NOTE: The data set WORK.FIRST_HALF_HOST has 36 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.04 seconds
+      cpu time            0.04 seconds
+      
+
+206
+207        data July_host; set project.july;
+208        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+209        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.JULY.
+NOTE: The data set WORK.JULY_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+210
+211        data August_host; set project.AUGUST;
+212        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+213        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.AUGUST.
+NOTE: The data set WORK.AUGUST_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+214
+215        data September_host; set project.SEPT;
+216        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+217        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.SEPT.
+NOTE: The data set WORK.SEPTEMBER_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+218
+219        data October_host; set project.Oct;
+220        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+221        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.OCT.
+NOTE: The data set WORK.OCTOBER_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+222
+223        data November_host; set project.Nov;
+224        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+225        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.NOV.
+NOTE: The data set WORK.NOVEMBER_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+226        data December_host; set project.Dec;
+227        keep host_id price neighbourhood zipcode host_name availability_30 calendar_last_scraped host_listings_count latitude longitude;
+228        run;
+
+NOTE: There were 6 observations read from the data set PROJECT.DEC.
+NOTE: The data set WORK.DECEMBER_HOST has 6 observations and 10 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+229
+230        data Second_half_host;set July_host August_host September_host October_host November_host December_host;
+231        	revenue= price *availability_30;
+232        run;
+
+NOTE: There were 6 observations read from the data set WORK.JULY_HOST.
+NOTE: There were 6 observations read from the data set WORK.AUGUST_HOST.
+NOTE: There were 6 observations read from the data set WORK.SEPTEMBER_HOST.
+NOTE: There were 6 observations read from the data set WORK.OCTOBER_HOST.
+NOTE: There were 6 observations read from the data set WORK.NOVEMBER_HOST.
+NOTE: There were 6 observations read from the data set WORK.DECEMBER_HOST.
+NOTE: The data set WORK.SECOND_HALF_HOST has 36 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.05 seconds
+      cpu time            0.05 seconds
+      
+
+233
+234        data Year_host;set First_half_host Second_half_host;
+235        run;
+
+NOTE: There were 36 observations read from the data set WORK.FIRST_HALF_HOST.
+NOTE: There were 36 observations read from the data set WORK.SECOND_HALF_HOST.
+NOTE: The data set WORK.YEAR_HOST has 72 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+236
+237
+238        /*choose the top5 host in the first half year, second half and whole year*/
+239        /*first half year*/
+240        %web_drop_table(project.FIrst_top);
+241
+242        PROC SQL;
+243        CREATE TABLE project.FIrst_top
+244        AS
+245        SELECT
+246        DISTINCT FIRST_HALF_HOST.host_id, COUNT(FIRST_HALF_HOST.host_name)
+247        AS property, FIRST_HALF_HOST.neighbourhood,FIRST_HALF_HOST.host_listings_count,First_HALF_HOST.latitude,First_HALF_HOST.longitude, FIRST_HALF_HOST.calendar_last_scraped, FIRST_HALF_HOST.zipcode, FIRST_HALF_HOST.price, FIRST_HALF_HOST.availability_30, SUM(FIRST_HALF_HOST.revenue)
+248        AS revenue
+249        FROM WORK.FIRST_HALF_HOST FIRST_HALF_HOST
+250        GROUP BY FIRST_HALF_HOST.host_id
+251        ORDER BY revenue DESC;
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table PROJECT.FIRST_TOP created, with 36 rows and 11 columns.
+252        QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.03 seconds
+      cpu time            0.03 seconds
+      
+
+253
+254        %web_open_table(project.FIrst_top);
+255
+256        /*second half year*/
+257        %web_drop_table(project.Second_top);
+258
+259        PROC SQL;
+260        CREATE TABLE project.Second_top
+261        AS
+262        SELECT
+263        DISTINCT Second_HALF_HOST.host_id, COUNT(Second_HALF_HOST.host_name)
+264        AS property, Second_HALF_HOST.neighbourhood,Second_HALF_HOST.latitude,Second_HALF_HOST.longitude,Second_HALF_HOST.host_listings_count,Second_HALF_HOST.latitude,Second_HALF_HOST.longitude, Second_HALF_HOST.calendar_last_scraped, Second_HALF_HOST.zipcode, Second_HALF_HOST.price, Second_HALF_HOST.availability_30, SUM(Second_HALF_HOST.revenue)
+265        AS revenue
+266        FROM WORK.Second_HALF_HOST Second_HALF_HOST
+267        GROUP BY Second_HALF_HOST.host_id
+268        ORDER BY revenue DESC;
+WARNING: Variable latitude already exists on file PROJECT.SECOND_TOP.
+WARNING: Variable longitude already exists on file PROJECT.SECOND_TOP.
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table PROJECT.SECOND_TOP created, with 35 rows and 11 columns.
+269        QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+270
+271        %web_open_table(project.Second_top);
+272
+273        /*first half year top5*/
+274        %web_drop_table(WORK.First_Half_5);
+275
+276
+277        PROC SQL;
+278        CREATE TABLE WORK.First_Half_5
+279        AS
+280        SELECT
+281        DISTINCT FIRST_HALF_HOST.host_id, COUNT(FIRST_HALF_HOST.host_name)
+282        AS count, FIRST_HALF_HOST.host_listings_count, FIRST_HALF_HOST.neighbourhood,First_HALF_HOST.latitude,First_HALF_HOST.longitude, FIRST_HALF_HOST.zipcode, FIRST_HALF_HOST.price, FIRST_HALF_HOST.calendar_last_scraped, FIRST_HALF_HOST.availability_30, SUM(FIRST_HALF_HOST.revenue)
+283        AS revenue
+284        FROM WORK.FIRST_HALF_HOST FIRST_HALF_HOST
+285        WHERE
+286           ( FIRST_HALF_HOST.host_id IN
+287              ( 1.04309976E8, 1.18565935E8, 1.57959474E8, 1710302.0, 2.10733801E8 )
+288           )
+289        GROUP BY FIRST_HALF_HOST.host_id
+290        ORDER BY revenue DESC;
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.FIRST_HALF_5 created, with 30 rows and 11 columns.
+291        QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+292
+293        %web_open_table(WORK.First_Half_5);
+294
+295        /*second half year top5*/
+296        PROC SQL;
+297        CREATE TABLE WORK.Second_Half_5
+298        AS
+299        SELECT
+300        DISTINCT Second_HALF_HOST.host_id, COUNT(Second_HALF_HOST.host_name)
+301        AS count, Second_HALF_HOST.host_listings_count, Second_HALF_HOST.neighbourhood,Second_HALF_HOST.latitude,Second_HALF_HOST.longitude, Second_HALF_HOST.zipcode, Second_HALF_HOST.price, Second_HALF_HOST.calendar_last_scraped, Second_HALF_HOST.availability_30, SUM(Second_HALF_HOST.revenue)
+302        AS revenue
+303        FROM WORK.Second_HALF_HOST Second_HALF_HOST
+304        WHERE
+305           ( Second_HALF_HOST.host_id IN
+306              ( 1.04309976E8, 1.18565935E8, 1.57959474E8, 114353388.0, 2.10733801E8 )
+307           )
+308        GROUP BY Second_HALF_HOST.host_id
+309        ORDER BY revenue DESC;
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.SECOND_HALF_5 created, with 29 rows and 11 columns.
+310        QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+311
+312        %web_open_table(WORK.Second_Half_5);
+313
+314        /*whole year top5*/
+315        PROC SQL;
+316        CREATE TABLE WORK.Year_host_5
+317        AS
+318        SELECT
+319        DISTINCT Year_host.host_id, COUNT(Year_host.host_name)
+320        AS count, Year_host.host_listings_count, Year_host.neighbourhood,Year_host.latitude,Year_host.longitude, Year_host.zipcode, Year_host.price, Year_host.calendar_last_scraped, Year_host.availability_30, SUM(Year_host.revenue)
+321        AS revenue
+322        FROM WORK.Year_host Year_host
+323        GROUP BY Year_host.host_id
+324        ORDER BY revenue DESC;
+NOTE: The query requires remerging summary statistics back with the original data.
+NOTE: Table WORK.YEAR_HOST_5 created, with 67 rows and 11 columns.
+325        QUIT;
+NOTE: PROCEDURE SQL used (Total process time):
+      real time           0.02 seconds
+      cpu time            0.02 seconds
+      
+
+326
+327        %web_open_table(WORK.Year_host_5);

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-18T07:19:41.412757Z",
+  "_captured_run_id": "r_30af6006082f4bbb8b1f9ad841bcd70a",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Table WORK.FIRST_HALF_5 created, with 30 rows and 11 columns.",
+    "NOTE: Table WORK.SECOND_HALF_5 created, with 29 rows and 11 columns.",
+    "NOTE: Table WORK.YEAR_HOST_5 created, with 67 rows and 11 columns."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_host_revenue_top",
+  "source_file": "code_edward.sas",
+  "source_blob_sha": "9ca17af2367507238f508b114061f37b741a9fd5",
+  "source_commit": "517e46170eca0d8a2c5e81047793f162c9e97429",
+  "notes": "Lines 1-150 of code_edward.sas (monthly host extracts, first/second-half and whole-year host revenue via PROC SQL). libname path pointed at the bundle folder; 12 small monthly datasets of 6 sample hosts built in autoexec; SAS Studio %web_* macros stubbed; the PROC SGMAP maps are not part of this bundle."
+}
